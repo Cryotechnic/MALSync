@@ -143,6 +143,7 @@
       "*://*.voiranime.cx/*"
     ],
     "iframe": [
+      "*://*.mxdrop.st/e/*",
       "*://susanexpectcare.com/e/*",
       "*://caseyseemavoid.com/e/*"
     ]
